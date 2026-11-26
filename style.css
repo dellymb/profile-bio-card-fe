@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url(./Assets/turquoise-coloured\ acidic\ crater\ lake.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.main-container {
+  width: 450px;
+  background: rgba(26, 24, 20, 0.55);
+  border-radius: 16px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 48px 40px;
+  text-align: center;
+  margin: auto;
+  margin-top: 5%;
+  margin-bottom: 5%;
+}
+
+.profile-picture img {
+  border-radius: 50%;
+  width: 180px;
+  height: 180px;
+  margin-top: 5%;
+  margin-bottom: -20px;
+}
+
+.header-container h1 {
+  font-family: "Baloo 2", sans-serif;
+  font-size: 2.15rem;
+  color: #fdfcfa;
+  letter-spacing: 4px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.header-container h2 {
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  color: #d9a66b;
+  letter-spacing: 0.02em;
+  margin-bottom: 20px;
+}
+
+.social-links h3 {
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  color: #d9a66b;
+  margin-bottom: 14px;
+}
+
+.bio p {
+  font-family: "Inter", sans-serif;
+  font-weight: 300;
+  text-align: center;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: rgba(253, 252, 250, 0.9);
+  max-width: 34ch;
+  margin: 0 auto 28px;
+}
+
+.icons ul {
+  margin: 0;
+  padding: 0;
+}
+
+.icons li {
+  display: inline-block;
+  list-style: none;
+}
+
+.icons li a {
+  color: #f3f0ec;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+.icons li a:hover i {
+  color: #c58f9b;
+}
